@@ -1,0 +1,5 @@
+Carlos Luz - site (Jiu-Jitsu em /, Judo em /judo/index.html)
+Deploy na Vercel (na pasta do site):
+  npx vercel login
+  npx vercel deploy --prod
+Estatico, sem build. O vercel.json mantem noindex ate autorizacao.
