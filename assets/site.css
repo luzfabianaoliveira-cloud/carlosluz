@@ -110,3 +110,13 @@ footer.f a{color:#D4AF5A}
  .wa-fab{min-height:46px;padding:0 16px;font-size:14px}
  footer{padding-bottom:84px}
 }
+
+@media(max-width:640px){
+#about .coachpic{max-width:300px;margin:0 auto;flex-basis:100%}
+#about .coachpic img{aspect-ratio:4/5!important;object-position:50% 12%}
+#about .coachpic span{display:none}
+#about h2{font-size:30px!important;margin-bottom:22px!important}
+#about .stats{grid-template-columns:1fr 1fr!important;gap:22px 18px!important}
+#about .stats .disp{font-size:26px!important}
+#about .stats p{font-size:13.5px;line-height:1.4}
+}
