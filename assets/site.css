@@ -93,3 +93,20 @@ footer.f a{color:#D4AF5A}
 @media(max-width:520px){.hl-list li{grid-template-columns:1fr;gap:2px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 @media(max-width:820px){.hero-toggle{right:auto;left:16px}}
+
+/* mobile: video as a clean band on top, text on solid graphite below (Judo hero) */
+@media(max-width:820px){
+ .hero:not(.photo){min-height:0}
+ .hero:not(.photo) .hero-media{inset:0 0 auto 0;height:280px}
+ .hero:not(.photo) .hero-shade{background:linear-gradient(180deg,rgba(23,24,23,.78) 0%,rgba(23,24,23,.10) 28%,rgba(23,24,23,.05) 55%,#171817 100%)}
+ .hero:not(.photo) .hero-body{padding-top:196px}
+ .hero:not(.photo) .hero-cols{padding-top:0;padding-bottom:48px;gap:24px}
+ .hero:not(.photo) .h1{font-size:clamp(46px,14vw,72px)}
+ .hero:not(.photo) .sub{font-size:clamp(20px,6vw,26px);line-height:1.1}
+ .hero:not(.photo) .hero-toggle{top:224px;bottom:auto;left:auto;right:16px;width:40px;height:40px}
+ nav.main .brand small{display:none}
+ nav.main{gap:12px;flex-wrap:nowrap}
+ nav.main .btn,nav.main .brand{white-space:nowrap}
+ .wa-fab{min-height:46px;padding:0 16px;font-size:14px}
+ footer{padding-bottom:84px}
+}
