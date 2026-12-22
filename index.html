@@ -67,11 +67,173 @@
  <details class="faq"><summary>Who are the lessons for?<span class="p" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></summary><p>Children and adults, one-to-one. Jiu-Jitsu can be gi or no-gi.</p></details><details class="faq"><summary>Do I need experience?<span class="p" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></summary><p>Sessions start from your level. Carlos will talk with you about your goals and experience before the first session.</p></details><details class="faq"><summary>How long is a session and what does it cost?<span class="p" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></summary><p>60 minutes. Private Jiu-Jitsu: AED 250, or AED 2,250 for 10 sessions. Personal Training: AED 200, or AED 1,800 for 10 sessions.</p></details><details class="faq"><summary>Where do sessions take place?<span class="p" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></summary><p>Hili Complex, Al Ain, with no travel fee, or at your home in Al Ain. Abu Dhabi and Dubai carry a travel fee agreed before booking.</p></details><details class="faq"><summary>What does Personal Training include?<span class="p" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></summary><p>Strength and conditioning, built around your level and routine. It does not include rehabilitation, injury treatment or nutrition plans.</p></details><details class="faq"><summary>How do booking and cancellation work?<span class="p" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></summary><p>Message Carlos on WhatsApp. Your session is confirmed only after Carlos agrees the time and location with you. Cancel at least 24 hours before the session at no charge. A cancellation within 24 hours carries a fee of AED 80.</p></details>
 </div></section>
 
+<section class="sec" id="request" aria-labelledby="req-t"><div class="wrapx">
+ <p class="eyebrow"><i></i>Request a session</p>
+ <h2 id="req-t" class="disp">Pick a date. <span class="gold" style="color:#7A5C24">Send your request.</span></h2>
+ <p class="lead" style="max-width:40rem">Choose the training, a day and a time. Your request opens in WhatsApp, ready to send to Carlos.</p>
+ <div class="reqbox">
+ <div id="form-wrap"><form class="reqform" id="req-form" aria-label="Session request" novalidate>
+  <div class="full"><label class="lbl" for="f-mod">Training</label><select class="fld" id="f-mod" aria-describedby="e-mod" aria-invalid="false"><option value="">Choose…</option><option value="Private Jiu-Jitsu">Private Jiu-Jitsu</option><option value="Personal Training">Personal Training</option><option value="Not sure yet">Not sure yet</option></select><p class="err" hidden id="e-mod"></p></div>
+  <fieldset class="full" aria-describedby="e-who" style="border:0;margin:0;padding:0;min-width:0"><legend class="lbl" style="padding:0">The session is for</legend><div class="who"><label><input type="radio" name="who" value="adult"> Myself (adult)</label><label><input type="radio" name="who" value="child"> My child</label></div><p class="err" hidden id="e-who"></p></fieldset>
+  <div><label class="lbl" for="f-name" id="lbl-name">Your name</label><input class="fld" id="f-name" type="text" autocomplete="name" aria-describedby="e-name" aria-invalid="false"><p class="err" hidden id="e-name"></p></div>
+  <div><label class="lbl" for="f-phone">WhatsApp number, with country code</label><input class="fld" id="f-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+971 50 123 4567" aria-describedby="e-phone" aria-invalid="false"><p class="err" hidden id="e-phone"></p></div>
+  <div class="full"><label class="lbl" for="f-goal">Main goal</label><select class="fld" id="f-goal" aria-describedby="e-goal" aria-invalid="false"><option value="">Choose…</option><option value="Training for my child">Training for my child</option><option value="Starting Jiu-Jitsu">Starting Jiu-Jitsu</option><option value="Improving my technique">Improving my technique</option><option value="Building strength and fitness">Building strength and fitness</option></select><p class="err" hidden id="e-goal"></p></div>
+  <div class="full"><label class="lbl" for="f-area">Where would you like to train?</label><select class="fld" id="f-area" aria-describedby="e-area" aria-invalid="false"><option value="">Choose…</option><option value="Hili Complex, Al Ain">At Hili Complex, Al Ain</option><option value="My home in Al Ain">At my home in Al Ain</option><option value="My home in Abu Dhabi (travel fee)">At my home in Abu Dhabi (travel fee)</option><option value="My home in Dubai (travel fee)">At my home in Dubai (travel fee)</option></select><p class="err" hidden id="e-area"></p></div>
+  <div class="full"><label class="lbl" for="f-daybtn" id="lbl-when">Preferred date and time</label>
+<button type="button" class="fld cal-trigger" id="f-daybtn" aria-expanded="false" aria-controls="cal-panel" aria-describedby="e-day e-period" aria-invalid="false"><span id="f-daytxt">Choose a date and time…</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg></button>
+<input type="hidden" id="f-day" value=""><input type="hidden" id="f-period" value="">
+<div class="cal-panel" id="cal-panel" hidden>
+<div class="cal-head"><button type="button" class="cal-nav" id="cal-prev" aria-label="Previous month">‹</button><strong id="cal-title" aria-live="polite"></strong><button type="button" class="cal-nav" id="cal-next" aria-label="Next month">›</button></div>
+<div class="cal-grid cal-dow" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+<div class="cal-grid" id="cal-days" role="group" aria-label="Choose a day"></div>
+<div id="cal-slots-wrap" hidden><p class="cal-sub" id="cal-slots-title"></p><div class="cal-slots" id="cal-slots" role="group" aria-label="Available times"></div></div>
+<p class="cal-note">Your session is confirmed only after Carlos agrees the time and location with you.</p>
+</div>
+<p class="err" hidden="" id="e-day"></p>
+<p class="err" hidden="" id="e-period"></p>
+  </div>
+  <div class="full" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding-top:6px"><button class="btn btn-ink" type="submit">Request My Private Session</button><span style="font-size:13px;line-height:1.5;color:#6A675F">We only use these details to reply to your request. <a href="privacy/">Privacy policy</a>.</span></div>
+ </form></div>
+ <div hidden id="done-wrap" class="donebox"><div role="status" style="display:flex;flex-direction:column;gap:18px">
+  <h3 class="disp" style="margin:0;font-size:34px">Your request is ready.</h3>
+  <p style="margin:0;font-size:16px;line-height:1.6;color:#4A4A45">It has not been sent yet. Open WhatsApp to send it to Carlos. The message below is filled in for you, and you'll still need to press send.</p>
+  <pre id="wa-msg"></pre>
+  <p style="margin:0;padding:14px 16px;border-left:3px solid #B9A7D6;background:#F1ECF8;font-size:15px;line-height:1.55;color:#3A2F52">Your session is confirmed only after Carlos agrees the time and location with you.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="btn btn-gold" href="#" id="wa-link" rel="noopener" target="_blank">Open WhatsApp with this message</a><button class="btn" id="edit-btn" style="background:transparent;border-color:#1E1F22;color:#1E1F22" type="button">Edit my details</button></div>
+ </div></div>
+ </div>
+</div></section>
 <section class="sec tatami dark cta" aria-labelledby="c-t"><div class="wrapx">
  <h2 id="c-t" class="disp">Ready to <span class="gold">start?</span></h2>
  <p class="lead" style="margin:0 auto 28px">Tell Carlos who the lessons are for and when you are free.</p>
- <a class="btn btn-gold" href="https://wa.me/971554395055?text=Hello%20Carlos%2C%20I%20would%20like%20to%20request%20a%20private%20session." target="_blank" rel="noopener">Request My Private Session <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+ <a class="btn btn-gold" href="#request">Request My Private Session <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
  <p class="mini" style="margin-top:16px">Your session is confirmed only after Carlos agrees the time and location with you.</p>
 </div></section>
 <footer class="f"><div class="wrapx">© Carlos Luz | Private Coaching · Al Ain, UAE · WhatsApp +971 55 439 5055</div></footer><a class="wa-fab" href="https://wa.me/971554395055?text=Hello%20Carlos%2C%20I%20would%20like%20to%20ask%20about%20private%20coaching." target="_blank" rel="noopener">WhatsApp</a>
+<script>
+(function () {
+  var WA = '971554395055';
+  function $(s) { return document.querySelector(s); }
+  function $all(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  var FIELDS = { modality: ['#f-mod', '#e-mod'], who: [null, '#e-who'], name: ['#f-name', '#e-name'], phone: ['#f-phone', '#e-phone'], goal: ['#f-goal', '#e-goal'], area: ['#f-area', '#e-area'], day: ['#f-daybtn', '#e-day'], period: ['#f-daybtn', '#e-period'] };
+  var state = { who: '' };
+  function clearErr(k) { var f = FIELDS[k]; if (f[0]) $(f[0]).setAttribute('aria-invalid', 'false'); var e = $(f[1]); e.hidden = true; e.textContent = ''; }
+  function setErr(k, msg) { var f = FIELDS[k]; if (f[0]) $(f[0]).setAttribute('aria-invalid', 'true'); var e = $(f[1]); e.hidden = false; e.textContent = msg; }
+  // ---- Date and time picker ----
+  // SCHEDULE: edit here. Weekday keys: 0=Sunday ... 6=Saturday. Times are start times (24 h, Dubai time).
+  // PLACEHOLDER HOURS: confirm real days and hours with Carlos before sharing the site.
+  var SCHEDULE = {
+    start: '2027-01-16',
+    monthsAhead: 5,
+    weekly: {
+      0: [],
+      1: ['06:00', '07:00', '08:00', '17:00', '18:00', '19:00', '20:00'],
+      2: ['06:00', '07:00', '08:00', '17:00', '18:00', '19:00', '20:00'],
+      3: ['06:00', '07:00', '08:00', '17:00', '18:00', '19:00', '20:00'],
+      4: ['06:00', '07:00', '08:00', '17:00', '18:00', '19:00', '20:00'],
+      5: ['06:00', '07:00', '08:00', '17:00', '18:00', '19:00', '20:00'],
+      6: ['08:00', '09:00', '10:00', '11:00'],
+    },
+    blocked: [] // dates Carlos is unavailable, e.g. '2027-01-25'
+  };
+  var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function iso(y, m, d) { return y + '-' + pad(m + 1) + '-' + pad(d); }
+  function parts(i) { var a = i.split('-'); return { y: +a[0], m: +a[1] - 1, d: +a[2] }; }
+  function dubaiToday() {
+    try { return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Dubai' }); } catch (e) { var n = new Date(); return iso(n.getFullYear(), n.getMonth(), n.getDate()); }
+  }
+  var minDate = dubaiToday() > SCHEDULE.start ? dubaiToday() : SCHEDULE.start;
+  var minP = parts(minDate);
+  var viewY = minP.y, viewM = minP.m;
+  var lastMonthIdx = minP.y * 12 + minP.m + SCHEDULE.monthsAhead;
+  var pick = { date: '', time: '' };
+  function slotsFor(i) {
+    if (i < minDate || SCHEDULE.blocked.indexOf(i) > -1) return [];
+    var p = parts(i); return SCHEDULE.weekly[new Date(Date.UTC(p.y, p.m, p.d)).getUTCDay()] || [];
+  }
+  function longDate(i) { var p = parts(i); return DOW[new Date(Date.UTC(p.y, p.m, p.d)).getUTCDay()] + ' ' + p.d + ' ' + MONTHS[p.m].slice(0, 3) + ' ' + p.y; }
+  var calBtn = $('#f-daybtn'), calPanel = $('#cal-panel');
+  function renderCal() {
+    $('#cal-title').textContent = MONTHS[viewM] + ' ' + viewY;
+    $('#cal-prev').disabled = viewY * 12 + viewM <= minP.y * 12 + minP.m;
+    $('#cal-next').disabled = viewY * 12 + viewM >= lastMonthIdx;
+    var box = $('#cal-days'); box.innerHTML = '';
+    var first = (new Date(Date.UTC(viewY, viewM, 1)).getUTCDay() + 6) % 7;
+    var n = new Date(Date.UTC(viewY, viewM + 1, 0)).getUTCDate();
+    for (var k = 0; k < first; k++) { var pd = document.createElement('span'); pd.className = 'cal-pad'; box.appendChild(pd); }
+    for (var d = 1; d <= n; d++) {
+      (function (d) {
+        var i = iso(viewY, viewM, d), b = document.createElement('button');
+        b.type = 'button'; b.className = 'cal-day'; b.textContent = d;
+        var ok = slotsFor(i).length > 0;
+        b.disabled = !ok;
+        b.setAttribute('aria-label', longDate(i) + (ok ? '' : ', not available'));
+        b.setAttribute('aria-pressed', pick.date === i ? 'true' : 'false');
+        b.addEventListener('click', function () { pick.date = i; pick.time = ''; renderCal(); renderSlots(); });
+        box.appendChild(b);
+      })(d);
+    }
+  }
+  function renderSlots() {
+    var wrap = $('#cal-slots-wrap'), box = $('#cal-slots'); box.innerHTML = '';
+    if (!pick.date) { wrap.hidden = true; return; }
+    wrap.hidden = false;
+    $('#cal-slots-title').textContent = 'Available times on ' + longDate(pick.date);
+    slotsFor(pick.date).forEach(function (t) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'cal-slot'; b.textContent = t;
+      b.setAttribute('aria-pressed', pick.time === t ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        pick.time = t; $('#f-day').value = pick.date; $('#f-period').value = t;
+        $('#f-daytxt').textContent = longDate(pick.date) + ' · ' + t;
+        clearErr('day'); clearErr('period');
+        calPanel.hidden = true; calBtn.setAttribute('aria-expanded', 'false'); calBtn.focus();
+        renderSlots();
+      });
+      box.appendChild(b);
+    });
+  }
+  calBtn.addEventListener('click', function () {
+    var open = calPanel.hidden; calPanel.hidden = !open; calBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) { renderCal(); renderSlots(); }
+  });
+  $('#cal-prev').addEventListener('click', function () { viewM--; if (viewM < 0) { viewM = 11; viewY--; } renderCal(); });
+  $('#cal-next').addEventListener('click', function () { viewM++; if (viewM > 11) { viewM = 0; viewY++; } renderCal(); });
+  calPanel.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape') { calPanel.hidden = true; calBtn.setAttribute('aria-expanded', 'false'); calBtn.focus(); }
+  });
+
+  Object.keys(FIELDS).forEach(function (k) { var f = FIELDS[k]; if (!f[0]) return; var el = $(f[0]); el.addEventListener('input', function () { clearErr(k); }); el.addEventListener('change', function () { clearErr(k); }); });
+  $all('input[name="who"]').forEach(function (r) { r.addEventListener('change', function () { state.who = r.value; clearErr('who'); $('#lbl-name').textContent = r.value === 'child' ? 'Parent or guardian’s name' : 'Your name'; }); });
+  function values() { return { modality: $('#f-mod').value, who: state.who, name: $('#f-name').value.trim(), phone: $('#f-phone').value.trim(), goal: $('#f-goal').value, area: $('#f-area').value, day: $('#f-day').value, period: $('#f-period').value }; }
+  function validate(f) {
+    var e = {};
+    if (!f.modality) e.modality = 'Choose the training you are interested in.';
+    if (!f.who) e.who = 'Tell us who the session is for.';
+    if (f.name.length < 2) e.name = f.who === 'child' ? 'Enter the parent or guardian’s name.' : 'Enter your name.';
+    var digits = f.phone.replace(/[^0-9]/g, '');
+    if (f.phone.charAt(0) !== '+' || digits.length < 8 || digits.length > 15) e.phone = 'Enter a WhatsApp number starting with + and the country code, e.g. +971 50 123 4567.';
+    if (!f.goal) e.goal = 'Choose your main goal.';
+    if (!f.area) e.area = 'Choose where you would like to train.';
+    if (!pick.date) e.day = 'Choose a date and time.'; else if (!f.period) e.period = 'Choose a time.';
+    return e;
+  }
+  function message(f) {
+    return 'Hello Carlos, I would like to request a private session.\n' + 'Training: ' + f.modality + '\n' + 'For: ' + (f.who === 'child' ? 'my child' : 'myself (adult)') + '\n' +
+      (f.who === 'child' ? 'Parent/guardian: ' : 'Name: ') + f.name + '\n' + 'WhatsApp: ' + f.phone + '\n' + 'Goal: ' + f.goal + '\n' + 'Location: ' + f.area + '\n' + 'Preferred: ' + longDate(f.day) + ', ' + f.period;
+  }
+  $('#req-form').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var f = values(); Object.keys(FIELDS).forEach(clearErr);
+    var errs = validate(f), keys = Object.keys(errs);
+    if (keys.length) { keys.forEach(function (k) { setErr(k, errs[k]); }); var first = FIELDS[keys[0]][0] ? $(FIELDS[keys[0]][0]) : $('input[name="who"]'); if (first) first.focus(); return; }
+    var msg = message(f);
+    $('#wa-msg').textContent = msg;
+    $('#wa-link').setAttribute('href', 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg));
+    $('#form-wrap').hidden = true; var d = $('#done-wrap'); d.hidden = false; d.setAttribute('tabindex', '-1'); d.focus();
+  });
+  $('#edit-btn').addEventListener('click', function () { $('#done-wrap').hidden = true; $('#form-wrap').hidden = false; calBtn.focus(); });
+})();
+</script>
 </body></html>
